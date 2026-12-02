@@ -1,5 +1,7 @@
 # Completed real-data experiment — 30 October 2026
 
+[Experiment index](../README.md) · [October 30 protocol and notebooks](README.md) · [November 2 three-seed review](../reproducibility_20261102/README.md)
+
 All **15 fresh classifier fits** completed using the same frozen partitions and
 seed 44. No PLM was downloaded or recomputed. The classifier batch used two CPU
 threads and approximately 13.1 minutes of summed fit/evaluation time.

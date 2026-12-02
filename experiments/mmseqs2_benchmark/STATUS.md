@@ -1,4 +1,6 @@
-# Execution status — 2026-10-29
+# Preparation status snapshot — October 29, 2026
+
+This page records the October 29 preparation branch. The subsequent [October 30 benchmark](../cluster_disjoint/RESULTS.md) and [November 2 review](../reproducibility_20261102/README.md) contain completed results.
 
 ## Completed
 

@@ -110,18 +110,9 @@ is not PCA; it acts on pair features, not each protein. There is no unprojected
 ESM-2/ESMC logistic reference here, so the notebook alone cannot quantify their
 performance loss due to projection. It also does not harmonize preprocessing.
 
-### Alignment with the paper
+### Completed MLP comparisons
 
-Notebook 03 does **not** remove MLP layers, test pooling methods, or directly
-ablate the final MLP. Label its results as feature diagnostics if retained.
-For the planned architecture study, the next experiment should train the
-original ProtT5 MLP reference plus three leave-one-fusion-block-out variants,
-with identical splits, training settings, validation checkpoint selection, and
-matched seeds. A shallower head can be a separate experiment. Those MLP ablations
-are not implemented by this notebook and must not be reported as completed.
-
-You can write data handling, frozen embeddings, the existing MLP, and the RF
-protocol now. Add numerical RF/ablation results only after real-data execution.
+Notebook 03 is a logistic-regression diagnostic of the pair features. The separate [October 30 experiment](../../experiments/cluster_disjoint/RESULTS.md#held-out-measurements) trained the full MLP and three variants that each omit one feature block for all three encoders. It also included a matched random forest. The [November 2 review](../../experiments/reproducibility_20261102/README.md) repeated those comparisons across three training seeds. Use those reports for the measured MLP and random-forest results.
 
 ## Validation of this revision
 

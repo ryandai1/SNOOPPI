@@ -1,6 +1,6 @@
 # Reproducibility notes
 
-These notes describe the current notebooks, including the 2026-10-13 normalization update. See [ablation and cache migration instructions](../../notebooks/ablations/README.md).
+These notes describe the historical Colab workflows under `notebooks/`, including the October 13 normalization update. The [experiment index](../../experiments/README.md) covers the later cluster-disjoint runs and their executed notebooks. See [ablation and cache migration instructions](../../notebooks/ablations/README.md).
 
 ## Preserved implementation details
 

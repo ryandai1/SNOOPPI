@@ -2,7 +2,7 @@
 
 [Repository overview](../README.md) · [Complete experiment guide](../docs/guides/draft-experiments.md) · [Revision notes](../docs/reference/draft-revision-notes.md)
 
-This folder contains the draft notebooks and their shared Python helpers. These are source-only review drafts; no new research result or model ranking is claimed.
+This folder contains the draft notebooks and their shared Python helpers. These notebooks are source-only review drafts. The [experiment index](../experiments/README.md) links to the completed runs and their results.
 
 | Notebook | Purpose |
 | --- | --- |

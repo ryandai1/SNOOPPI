@@ -1,10 +1,8 @@
 # Isolated MMseqs2 benchmark preparation
 
-**Status: preparation code tested on synthetic fixtures; real-data execution is blocked.**
-See [STATUS.md](STATUS.md) for exactly what was and was not run. No model scores,
-cluster counts, or scientific conclusions are claimed. Existing notebooks and
-artifacts are unchanged. This folder is an orchestration layer over the existing
-`drafting_code/snooppi_protocol.py` and `snooppi_utils.py` helpers.
+**Historical record from October 29, 2026.** This split-preparation workflow was tested on synthetic fixtures. Its [status snapshot](STATUS.md) records the execution limits at that time. See the [October 30 benchmark](../cluster_disjoint/RESULTS.md) and [November 2 review](../reproducibility_20261102/README.md) for measured results from the later workflow.
+
+The preparation code uses the existing `drafting_code/snooppi_protocol.py` and `snooppi_utils.py` helpers.
 
 ## Protocol chosen before looking at results
 

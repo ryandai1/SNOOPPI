@@ -1,10 +1,10 @@
-# Cluster-disjoint benchmark
+# Cluster-disjoint benchmark preparation
 
-Status: implemented and synthetically tested; the complete real-data run remains
-blocked by the large-file download host's network allowlist. Read [REPORT.md](REPORT.md).
-This is the maintained workflow on top of the preparation already merged in PR #8.
-The older PR #7 proposes a different policy (retaining whole interaction components);
-it is not needed to run this workflow.
+**Historical record from October 29, 2026.** This directory contains the preparation workflow, synthetic tests, and a partial real-data audit. The preparation report records the file-access blocker at that time. A later workflow completed the [October 30 benchmark](../cluster_disjoint/RESULTS.md), followed by the [November 2 review](../reproducibility_20261102/README.md).
+
+[Experiment index](../README.md) · [Preparation report](REPORT.md) · [Executed checks](CHECKS.md)
+
+PR #8 recorded this preparation. PR #7 explored a separate policy that retained whole interaction components.
 
 Original notebooks, CSVs and embedding caches are never modified. All generated
 row-level data and checkpoints belong under ignored `work/`, not public Git.
