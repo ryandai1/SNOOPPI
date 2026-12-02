@@ -23,7 +23,4 @@ One integration check executes the installed MMseqs2 binary on full-length synth
 sequences; a one-residue variant clusters with its parent while an unrelated sequence
 remains separate. No fake mapping replaces MMseqs2 in that check.
 
-These checks establish software behavior on synthetic fixtures. They do not establish
-real cache provenance, whole-source eligibility, scientific split feasibility or
-model performance. The private training CSV and caches still require the pending
-network-host allowlist update before scientific execution.
+These checks establish software behavior on synthetic fixtures. The [preparation report](REPORT.md) records the file-access state on October 29. The [October 30 benchmark](../cluster_disjoint/RESULTS.md) documents the later real-data checks and model performance.

@@ -1,8 +1,8 @@
 # Full-length MMseqs2 cluster-disjoint experiment
 
-Independent workflow using the historical Drive split CSVs as one source pool.
-This defines a **new benchmark**: historical test scores are not matched comparisons.
-See `RESULTS.md` for the execution status and measured results.
+[Experiment index](../README.md) · [November 2 reproducibility review](../reproducibility_20261102/README.md)
+
+This directory records the completed October 30 run with 15 matched classifier fits at seed 44. It draws a cluster-disjoint benchmark from the historical Drive CSVs, so the original pair-row experiment and this run have different evaluation cohorts. Start with the [results and verification summary](RESULTS.md).
 
 ## Jupyter notebooks
 

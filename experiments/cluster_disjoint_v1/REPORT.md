@@ -1,7 +1,6 @@
-# Status: BLOCKED — no final model results
+# Cluster-disjoint preparation report — October 29, 2026
 
-Prepared 29 October 2026. Scope: stronger cold-both generalization with full-length
-MMseqs2 clusters and matched frozen-encoder, RF and MLP comparisons.
+This historical report covers preparation for a split that holds out both partners' sequence clusters. It records the partial audit and file-access blocker as of October 29. The subsequent [October 30 benchmark](../cluster_disjoint/RESULTS.md) contains the measured results.
 
 ## What actually ran
 
@@ -43,7 +42,7 @@ of each class per partition. Do not search seeds for desirable test balance.
 Cluster-disjointness refers to detected MMseqs2 groups, not guaranteed absence of
 all remote homology or shared short domains.
 
-## Current execution blocker (updated 29 October 2026)
+## Execution blocker as of October 29
 
 The earlier proxy diagnosis was incomplete: shell commands need explicit network
 permission. With that enabled, GitHub and package downloads succeed. CPU PyTorch
@@ -73,7 +72,7 @@ candidate cap with three threads. Protocol version 2 records this change before
 any scientific-data execution. Complete source auditing and feasibility must run
 before the real classifier batch.
 
-## Limits and next action
+## Limits and proposed next action on October 29
 
 Apply the single-host allowlist change, transfer the original train CSV and caches,
 then run full preparation and audit cache provenance before fitting. The legacy

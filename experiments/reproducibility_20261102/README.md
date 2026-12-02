@@ -1,5 +1,7 @@
 # Three-seed reproducibility review — November 2, 2026
 
+[Experiment index](../README.md) · [October 30 baseline run](../cluster_disjoint/RESULTS.md)
+
 Start with **[01_results.ipynb](01_results.ipynb)**. It runs from the checked-in aggregate files and shows the measured comparisons, dependence sensitivity, and saved verification receipts. No Drive mount or private data is needed for this aggregate readout.
 
 | File | Purpose | What a rerun does |
@@ -35,7 +37,7 @@ Macro-AP is the mean of positive and negative average precision. Both explorator
 - Every source row is reconciled across retained pairs and exclusions (39,003 total). Retained pairs are 46.1% of cleaned data.
 - The largest test interaction component contains 1,212 of 1,783 pairs (68.0%). Row-independent confidence intervals are inappropriate.
 
-Raw source rows, split CSVs, membership mappings, embedding caches, exclusions and per-pair predictions stay in the private cloud records. **This PR publishes code and aggregate evidence only.** Hashes cannot restore missing raw data. MMseqs2's heuristic clustering does not establish absence of all remote homologs or shared domains. The historical protocol is documented in [cluster_disjoint/README.md](../cluster_disjoint/README.md).
+Raw source rows, split CSVs, membership mappings, embedding caches, exclusions and per-pair predictions stay in the private cloud records. The repository contains code and aggregate evidence. Rechecking private artifacts requires the original files in addition to their hashes. MMseqs2's heuristic clustering does not establish absence of all remote homologs or shared domains. The historical protocol is documented in [cluster_disjoint/README.md](../cluster_disjoint/README.md).
 
 ## Validation and provenance
 
@@ -49,11 +51,16 @@ Seed-44 scores are not numerically identical to the historical run. PyTorch stay
 
 ## Run the notebooks
 
-Use Python 3.12 and an isolated environment with pandas, NumPy, Matplotlib, nbformat, nbclient and ipykernel. Run from the repository root or this directory:
+Use Python 3.12 in an isolated environment with pandas, NumPy, Matplotlib, nbformat, nbclient, ipykernel, and nbconvert. From the repository root, run the aggregate notebook and write the executed copy to a temporary directory.
 
 ```bash
-python -m jupyter nbconvert --execute --to notebook --inplace experiments/reproducibility_20261102/01_results.ipynb
+snooppi_output_dir="$(mktemp -d)"
+python -m jupyter nbconvert --execute --to notebook \
+  --output-dir "$snooppi_output_dir" --output 01_results.executed \
+  experiments/reproducibility_20261102/01_results.ipynb
 ```
+
+Open `01_results.executed.ipynb` in the temporary directory to view the refreshed outputs.
 
 For optional retraining, install the scientific dependencies in `drafting_code/requirements.txt`. Supply trusted private inputs named `train.csv`, `validation.csv`, `test.csv`, `prott5.pt`, `esm2.pt`, `esmc.pt`; provide the verified split directory with its manifest and mapping. Edit the clearly marked paths in `02_retrain.ipynb`, choose a new destination, and enable `RUN_TRAINING`. Do not overwrite the recorded experiments. Restoring raw artifacts is a separate requirement from opening these notebooks.
 
